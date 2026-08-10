@@ -10,6 +10,17 @@ By day I work at Oracle Health on production clinical systems (SQL at scale, HIP
 - **[WaveClip](https://github.com/thetomtoro/WaveClip)** ([live](https://waveclip-nine.vercel.app)) - Song to short-form video: Whisper.cpp word-level transcription, Remotion rendering, BullMQ job queue.
 - **[claude-mobile-agent](https://github.com/thetomtoro/claude-mobile-agent)** - Claude Code from your phone over Tailscale, as an installable PWA with push notifications.
 
+Two pieces of that work are extracted as standalone open source:
+
+- **[reddit-leads-mcp](https://github.com/thetomtoro/reddit-leads-mcp)** - MCP server exposing the RedProwler search-and-score pipeline to Claude and other MCP clients.
+- **[llm-evalgate](https://github.com/thetomtoro/llm-evalgate)** - golden-dataset evals and CI quality gates for LLM pipelines: correctness, retrieval precision/recall, confidence calibration, hallucination rate.
+
+Some writing on how these systems are built:
+
+- [Cutting LLM costs roughly in half with a lexical pre-filter](writing/two-phase-llm-scoring.md)
+- [Designing LLM pipelines that fail gracefully](writing/llm-pipelines-that-fail-gracefully.md)
+- [Holding sub-50ms p99 in a Node bidding API](writing/sub-50ms-bidding-api.md)
+
 Longer-running work: I have operated the Bucketry Minecraft network since 2020 (90+ plugins, MySQL, monitoring, a live community that notices downtime), sell commercial Java plugins, and have shipped 18+ iOS apps to the App Store.
 
 TypeScript, Python, Java, Swift. Reach me at thetomtoro@gmail.com or [LinkedIn](https://www.linkedin.com/in/ongthomas).
